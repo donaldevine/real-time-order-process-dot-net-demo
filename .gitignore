@@ -1,0 +1,93 @@
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+**/packages/
+.nuget/packages/
+
+# Dotnet artifacts
+project.lock.json
+project.fragment.lock.json
+*.dotCover
+artifacts/
+publish/
+
+# Logs
+*.log
+logs/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+coverage/
+
+# Coverage outputs
+coverage.*
+*.lcov
+
+# User-specific files
+*.db
+*.db-shm
+*.db-wal
+*.pdb
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Temporary files
+*.tmp
+*.temp
+*.pid
+*.seed
+
+# Secret files
+secrets.json
+appsettings.*.json
+
+# Other
+*.vsix
+*.nupkg
+
+# Exclude generated docs
+*.xml
+
+# dotnet tool manifest
+.config/dotnet-tools.json
+
+# Ignore local launch settings
+Properties/launchSettings.json
+
+# Node (if present)
+node_modules/
+
+# Ignore Docker files built locally
+docker-compose.override.yml
+
+# Ignore local NuGet fallback folders
+.nuget/fallbackpackages/
+
+# End of file
